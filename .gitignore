@@ -1,0 +1,30 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Dependencies and bundled runtimes
+node_modules/
+.node/
+venv/
+.venv/
+
+# Build output and caches
+dist/
+dist-ssr/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local farmer accounts and generated artifacts
+backend/data/farmer_users.json
+benchmark/sample_generated_dossier.pdf
+*.log
+
+# Local editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
+.claude/

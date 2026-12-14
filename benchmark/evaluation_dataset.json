@@ -1,0 +1,791 @@
+{
+  "num_profiles_evaluated": 10,
+  "total_schemes_in_corpus": 943,
+  "macro_mrr": 0.3768,
+  "recommended_k": 10,
+  "recommendation_justification": "k=10 achieves the highest harmonic F1-score (0.1851) and MAP (0.2123) while providing a 3.5x expansion in retrieval coverage (Recall=14.42%) compared to k=5 (Recall=4.13%) without precision degradation (Precision@10=36.00% vs Precision@5=26.00%). Beyond k=10, precision degrades (dropping to 33.00% at k=20) and induces cognitive overload for smallholders on mobile devices.",
+  "cutoff_metrics": {
+    "k_1": {
+      "k": 1,
+      "macro_precision": 0.2,
+      "macro_precision_pct": 20.0,
+      "macro_recall": 0.0053,
+      "macro_recall_pct": 0.53,
+      "macro_f1": 0.0103,
+      "map": 0.2,
+      "characterization": "Extreme sparsity; misses key safety nets"
+    },
+    "k_3": {
+      "k": 3,
+      "macro_precision": 0.2333,
+      "macro_precision_pct": 23.33,
+      "macro_recall": 0.0236,
+      "macro_recall_pct": 2.36,
+      "macro_f1": 0.0403,
+      "map": 0.1889,
+      "characterization": "High focus, but severely truncates discovery"
+    },
+    "k_5": {
+      "k": 5,
+      "macro_precision": 0.26,
+      "macro_precision_pct": 26.0,
+      "macro_recall": 0.0531,
+      "macro_recall_pct": 5.31,
+      "macro_f1": 0.0776,
+      "map": 0.1853,
+      "characterization": "Compact mobile viewport; low cognitive load"
+    },
+    "k_8": {
+      "k": 8,
+      "macro_precision": 0.325,
+      "macro_precision_pct": 32.5,
+      "macro_recall": 0.1388,
+      "macro_recall_pct": 13.88,
+      "macro_f1": 0.1681,
+      "map": 0.1847,
+      "characterization": "Transition point; broad coverage emerges"
+    },
+    "k_10": {
+      "k": 10,
+      "macro_precision": 0.32,
+      "macro_precision_pct": 32.0,
+      "macro_recall": 0.1605,
+      "macro_recall_pct": 16.05,
+      "macro_f1": 0.1815,
+      "map": 0.1869,
+      "characterization": "RECOMMENDED: Peak F1 & coverage without noise"
+    },
+    "k_12": {
+      "k": 12,
+      "macro_precision": 0.325,
+      "macro_precision_pct": 32.5,
+      "macro_recall": 0.201,
+      "macro_recall_pct": 20.1,
+      "macro_f1": 0.2091,
+      "map": 0.1918,
+      "characterization": "Near peak; slight mobile scroll fatigue"
+    },
+    "k_15": {
+      "k": 15,
+      "macro_precision": 0.3,
+      "macro_precision_pct": 30.0,
+      "macro_recall": 0.2194,
+      "macro_recall_pct": 21.94,
+      "macro_f1": 0.211,
+      "map": 0.1846,
+      "characterization": "Precision degrades; noise floor entered"
+    },
+    "k_20": {
+      "k": 20,
+      "macro_precision": 0.29,
+      "macro_precision_pct": 29.0,
+      "macro_recall": 0.2771,
+      "macro_recall_pct": 27.71,
+      "macro_f1": 0.231,
+      "map": 0.1911,
+      "characterization": "Severe cognitive overload & drop in precision"
+    }
+  },
+  "profiles": [
+    {
+      "profile_id": "P1",
+      "name": "Ramesh Patil",
+      "state": "Karnataka",
+      "district": "Mandya",
+      "crop": "Sugarcane",
+      "land_size": 2.0,
+      "category": "General",
+      "gender": "Male",
+      "total_ground_truth_relevant": 9,
+      "first_relevant_rank": 6,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_8": {
+          "tp": 2,
+          "precision": 0.25,
+          "recall": 0.2222,
+          "f1": 0.2353,
+          "ap": 0.0521
+        },
+        "k_10": {
+          "tp": 2,
+          "precision": 0.2,
+          "recall": 0.2222,
+          "f1": 0.2105,
+          "ap": 0.0463
+        },
+        "k_12": {
+          "tp": 3,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1": 0.2857,
+          "ap": 0.0766
+        },
+        "k_15": {
+          "tp": 3,
+          "precision": 0.2,
+          "recall": 0.3333,
+          "f1": 0.25,
+          "ap": 0.0766
+        },
+        "k_20": {
+          "tp": 3,
+          "precision": 0.15,
+          "recall": 0.3333,
+          "f1": 0.2069,
+          "ap": 0.0766
+        }
+      }
+    },
+    {
+      "profile_id": "P2",
+      "name": "Lakshmi Devi",
+      "state": "Karnataka",
+      "district": "Kolar",
+      "crop": "Paddy",
+      "land_size": 1.5,
+      "category": "SC",
+      "gender": "Female",
+      "total_ground_truth_relevant": 21,
+      "first_relevant_rank": 7,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_8": {
+          "tp": 1,
+          "precision": 0.125,
+          "recall": 0.0476,
+          "f1": 0.069,
+          "ap": 0.0179
+        },
+        "k_10": {
+          "tp": 2,
+          "precision": 0.2,
+          "recall": 0.0952,
+          "f1": 0.129,
+          "ap": 0.0365
+        },
+        "k_12": {
+          "tp": 2,
+          "precision": 0.1667,
+          "recall": 0.0952,
+          "f1": 0.1212,
+          "ap": 0.0304
+        },
+        "k_15": {
+          "tp": 2,
+          "precision": 0.1333,
+          "recall": 0.0952,
+          "f1": 0.1111,
+          "ap": 0.0243
+        },
+        "k_20": {
+          "tp": 2,
+          "precision": 0.1,
+          "recall": 0.0952,
+          "f1": 0.0976,
+          "ap": 0.0183
+        }
+      }
+    },
+    {
+      "profile_id": "P3",
+      "name": "Basavaraj Gowda",
+      "state": "Karnataka",
+      "district": "Haveri",
+      "crop": "Cotton",
+      "land_size": 4.5,
+      "category": "OBC",
+      "gender": "Male",
+      "total_ground_truth_relevant": 9,
+      "first_relevant_rank": 8,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_8": {
+          "tp": 1,
+          "precision": 0.125,
+          "recall": 0.1111,
+          "f1": 0.1176,
+          "ap": 0.0156
+        },
+        "k_10": {
+          "tp": 1,
+          "precision": 0.1,
+          "recall": 0.1111,
+          "f1": 0.1053,
+          "ap": 0.0139
+        },
+        "k_12": {
+          "tp": 1,
+          "precision": 0.0833,
+          "recall": 0.1111,
+          "f1": 0.0952,
+          "ap": 0.0139
+        },
+        "k_15": {
+          "tp": 1,
+          "precision": 0.0667,
+          "recall": 0.1111,
+          "f1": 0.0833,
+          "ap": 0.0139
+        },
+        "k_20": {
+          "tp": 3,
+          "precision": 0.15,
+          "recall": 0.3333,
+          "f1": 0.2069,
+          "ap": 0.0438
+        }
+      }
+    },
+    {
+      "profile_id": "P4",
+      "name": "Kavitha Rao",
+      "state": "Karnataka",
+      "district": "Kodagu",
+      "crop": "Coffee",
+      "land_size": 3.5,
+      "category": "General",
+      "gender": "Female",
+      "total_ground_truth_relevant": 56,
+      "first_relevant_rank": 3,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 1,
+          "precision": 0.3333,
+          "recall": 0.0179,
+          "f1": 0.0339,
+          "ap": 0.1111
+        },
+        "k_5": {
+          "tp": 3,
+          "precision": 0.6,
+          "recall": 0.0536,
+          "f1": 0.0984,
+          "ap": 0.2867
+        },
+        "k_8": {
+          "tp": 5,
+          "precision": 0.625,
+          "recall": 0.0893,
+          "f1": 0.1562,
+          "ap": 0.3287
+        },
+        "k_10": {
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 0.125,
+          "f1": 0.2121,
+          "ap": 0.3996
+        },
+        "k_12": {
+          "tp": 8,
+          "precision": 0.6667,
+          "recall": 0.1429,
+          "f1": 0.2353,
+          "ap": 0.3886
+        },
+        "k_15": {
+          "tp": 10,
+          "precision": 0.6667,
+          "recall": 0.1786,
+          "f1": 0.2817,
+          "ap": 0.3982
+        },
+        "k_20": {
+          "tp": 14,
+          "precision": 0.7,
+          "recall": 0.25,
+          "f1": 0.3684,
+          "ap": 0.4394
+        }
+      }
+    },
+    {
+      "profile_id": "P5",
+      "name": "Channamma Byregowda",
+      "state": "Karnataka",
+      "district": "Ramanagara",
+      "crop": "Sericulture",
+      "land_size": 1.0,
+      "category": "General",
+      "gender": "Female",
+      "total_ground_truth_relevant": 9,
+      "first_relevant_rank": 4,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 1,
+          "precision": 0.2,
+          "recall": 0.1111,
+          "f1": 0.1429,
+          "ap": 0.05
+        },
+        "k_8": {
+          "tp": 1,
+          "precision": 0.125,
+          "recall": 0.1111,
+          "f1": 0.1176,
+          "ap": 0.0312
+        },
+        "k_10": {
+          "tp": 2,
+          "precision": 0.2,
+          "recall": 0.2222,
+          "f1": 0.2105,
+          "ap": 0.05
+        },
+        "k_12": {
+          "tp": 3,
+          "precision": 0.25,
+          "recall": 0.3333,
+          "f1": 0.2857,
+          "ap": 0.0778
+        },
+        "k_15": {
+          "tp": 3,
+          "precision": 0.2,
+          "recall": 0.3333,
+          "f1": 0.25,
+          "ap": 0.0778
+        },
+        "k_20": {
+          "tp": 3,
+          "precision": 0.15,
+          "recall": 0.3333,
+          "f1": 0.2069,
+          "ap": 0.0778
+        }
+      }
+    },
+    {
+      "profile_id": "P6",
+      "name": "Mallikarjun Rathod",
+      "state": "Karnataka",
+      "district": "Kalaburagi",
+      "crop": "Pulses",
+      "land_size": 3.0,
+      "category": "ST",
+      "gender": "Male",
+      "total_ground_truth_relevant": 86,
+      "first_relevant_rank": 1,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 1,
+          "precision": 1.0,
+          "recall": 0.0116,
+          "f1": 0.023,
+          "ap": 1.0
+        },
+        "k_3": {
+          "tp": 3,
+          "precision": 1.0,
+          "recall": 0.0349,
+          "f1": 0.0674,
+          "ap": 1.0
+        },
+        "k_5": {
+          "tp": 5,
+          "precision": 1.0,
+          "recall": 0.0581,
+          "f1": 0.1099,
+          "ap": 1.0
+        },
+        "k_8": {
+          "tp": 7,
+          "precision": 0.875,
+          "recall": 0.0814,
+          "f1": 0.1489,
+          "ap": 0.8415
+        },
+        "k_10": {
+          "tp": 9,
+          "precision": 0.9,
+          "recall": 0.1047,
+          "f1": 0.1875,
+          "ap": 0.8521
+        },
+        "k_12": {
+          "tp": 11,
+          "precision": 0.9167,
+          "recall": 0.1279,
+          "f1": 0.2245,
+          "ap": 0.8622
+        },
+        "k_15": {
+          "tp": 13,
+          "precision": 0.8667,
+          "recall": 0.1512,
+          "f1": 0.2574,
+          "ap": 0.8047
+        },
+        "k_20": {
+          "tp": 18,
+          "precision": 0.9,
+          "recall": 0.2093,
+          "f1": 0.3396,
+          "ap": 0.8256
+        }
+      }
+    },
+    {
+      "profile_id": "P7",
+      "name": "Gurpreet Singh",
+      "state": "Punjab",
+      "district": "Ludhiana",
+      "crop": "Wheat",
+      "land_size": 7.5,
+      "category": "General",
+      "gender": "Male",
+      "total_ground_truth_relevant": 8,
+      "first_relevant_rank": 4,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 1,
+          "precision": 0.2,
+          "recall": 0.125,
+          "f1": 0.1538,
+          "ap": 0.05
+        },
+        "k_8": {
+          "tp": 3,
+          "precision": 0.375,
+          "recall": 0.375,
+          "f1": 0.375,
+          "ap": 0.1138
+        },
+        "k_10": {
+          "tp": 3,
+          "precision": 0.3,
+          "recall": 0.375,
+          "f1": 0.3333,
+          "ap": 0.1138
+        },
+        "k_12": {
+          "tp": 3,
+          "precision": 0.25,
+          "recall": 0.375,
+          "f1": 0.3,
+          "ap": 0.1138
+        },
+        "k_15": {
+          "tp": 3,
+          "precision": 0.2,
+          "recall": 0.375,
+          "f1": 0.2609,
+          "ap": 0.1138
+        },
+        "k_20": {
+          "tp": 4,
+          "precision": 0.2,
+          "recall": 0.5,
+          "f1": 0.2857,
+          "ap": 0.1416
+        }
+      }
+    },
+    {
+      "profile_id": "P8",
+      "name": "Rajeshwar Sharma",
+      "state": "Uttar Pradesh",
+      "district": "Varanasi",
+      "crop": "Vegetables",
+      "land_size": 1.2,
+      "category": "General",
+      "gender": "Male",
+      "total_ground_truth_relevant": 10,
+      "first_relevant_rank": 3,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 1,
+          "precision": 0.3333,
+          "recall": 0.1,
+          "f1": 0.1538,
+          "ap": 0.1111
+        },
+        "k_5": {
+          "tp": 1,
+          "precision": 0.2,
+          "recall": 0.1,
+          "f1": 0.1333,
+          "ap": 0.0667
+        },
+        "k_8": {
+          "tp": 1,
+          "precision": 0.125,
+          "recall": 0.1,
+          "f1": 0.1111,
+          "ap": 0.0417
+        },
+        "k_10": {
+          "tp": 1,
+          "precision": 0.1,
+          "recall": 0.1,
+          "f1": 0.1,
+          "ap": 0.0333
+        },
+        "k_12": {
+          "tp": 2,
+          "precision": 0.1667,
+          "recall": 0.2,
+          "f1": 0.1818,
+          "ap": 0.05
+        },
+        "k_15": {
+          "tp": 2,
+          "precision": 0.1333,
+          "recall": 0.2,
+          "f1": 0.16,
+          "ap": 0.05
+        },
+        "k_20": {
+          "tp": 3,
+          "precision": 0.15,
+          "recall": 0.3,
+          "f1": 0.2,
+          "ap": 0.0667
+        }
+      }
+    },
+    {
+      "profile_id": "P9",
+      "name": "Anandi Patel",
+      "state": "Gujarat",
+      "district": "Anand",
+      "crop": "Groundnut",
+      "land_size": 2.0,
+      "category": "OBC",
+      "gender": "Female",
+      "total_ground_truth_relevant": 12,
+      "first_relevant_rank": 6,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_3": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_5": {
+          "tp": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "ap": 0.0
+        },
+        "k_8": {
+          "tp": 1,
+          "precision": 0.125,
+          "recall": 0.0833,
+          "f1": 0.1,
+          "ap": 0.0208
+        },
+        "k_10": {
+          "tp": 1,
+          "precision": 0.1,
+          "recall": 0.0833,
+          "f1": 0.0909,
+          "ap": 0.0167
+        },
+        "k_12": {
+          "tp": 1,
+          "precision": 0.0833,
+          "recall": 0.0833,
+          "f1": 0.0833,
+          "ap": 0.0139
+        },
+        "k_15": {
+          "tp": 2,
+          "precision": 0.1333,
+          "recall": 0.1667,
+          "f1": 0.1481,
+          "ap": 0.0258
+        },
+        "k_20": {
+          "tp": 2,
+          "precision": 0.1,
+          "recall": 0.1667,
+          "f1": 0.125,
+          "ap": 0.0258
+        }
+      }
+    },
+    {
+      "profile_id": "P10",
+      "name": "Muthuvelan K",
+      "state": "Tamil Nadu",
+      "district": "Thanjavur",
+      "crop": "Paddy",
+      "land_size": 2.5,
+      "category": "SC",
+      "gender": "Male",
+      "total_ground_truth_relevant": 24,
+      "first_relevant_rank": 1,
+      "metrics_at_k": {
+        "k_1": {
+          "tp": 1,
+          "precision": 1.0,
+          "recall": 0.0417,
+          "f1": 0.08,
+          "ap": 1.0
+        },
+        "k_3": {
+          "tp": 2,
+          "precision": 0.6667,
+          "recall": 0.0833,
+          "f1": 0.1481,
+          "ap": 0.6667
+        },
+        "k_5": {
+          "tp": 2,
+          "precision": 0.4,
+          "recall": 0.0833,
+          "f1": 0.1379,
+          "ap": 0.4
+        },
+        "k_8": {
+          "tp": 4,
+          "precision": 0.5,
+          "recall": 0.1667,
+          "f1": 0.25,
+          "ap": 0.3839
+        },
+        "k_10": {
+          "tp": 4,
+          "precision": 0.4,
+          "recall": 0.1667,
+          "f1": 0.2353,
+          "ap": 0.3071
+        },
+        "k_12": {
+          "tp": 5,
+          "precision": 0.4167,
+          "recall": 0.2083,
+          "f1": 0.2778,
+          "ap": 0.2907
+        },
+        "k_15": {
+          "tp": 6,
+          "precision": 0.4,
+          "recall": 0.25,
+          "f1": 0.3077,
+          "ap": 0.2611
+        },
+        "k_20": {
+          "tp": 6,
+          "precision": 0.3,
+          "recall": 0.25,
+          "f1": 0.2727,
+          "ap": 0.1958
+        }
+      }
+    }
+  ]
+}

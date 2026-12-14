@@ -1,0 +1,649 @@
+{
+  "system_environment": {
+    "benchmark_timestamp": "2026-10-22T09:23:26.714109",
+    "os_name": "Linux",
+    "os_release": "7.2.10-200.fc44.x86_64",
+    "os_version": "#1 SMP PREEMPT_DYNAMIC Sun Oct 11 18:11:51 UTC 2026",
+    "architecture": "x86_64",
+    "python_version": "3.13.9",
+    "node_version": "v22.22.2",
+    "cpu_model": "12th Gen Intel(R) Core(TM) i5-12450H",
+    "logical_cpu_cores": 12,
+    "total_ram_gb": 15.3,
+    "scikit_learn_version": "1.5.2",
+    "fastapi_version": "0.115.0",
+    "uvicorn_version": "0.30.6",
+    "caching_status": "Disabled (dynamic per-request calculation)",
+    "services_locality": "Localhost (Node.js port 5000, FastAPI port 8000)",
+    "database_backend": "Supabase PostgreSQL (Cloud Managed, queried via HTTPS/REST client)",
+    "dataset_size_schemes": 957
+  },
+  "ai_service_latency": {
+    "cold_start": {
+      "compute_latency_ms": 204.954,
+      "http_latency_ms": 155.34,
+      "http_status": 200
+    },
+    "steady_state_compute": {
+      "count": 100,
+      "mean_ms": 100.265,
+      "median_ms": 99.823,
+      "p95_ms": 124.652,
+      "p99_ms": 134.031,
+      "min_ms": 81.021,
+      "max_ms": 134.031,
+      "std_dev_ms": 11.65
+    },
+    "steady_state_fastapi_http": {
+      "count": 100,
+      "mean_ms": 159.991,
+      "median_ms": 156.317,
+      "p95_ms": 243.993,
+      "p99_ms": 273.459,
+      "min_ms": 123.672,
+      "max_ms": 273.459,
+      "std_dev_ms": 28.275
+    },
+    "error_rate_pct": 0.0,
+    "total_requests": 100
+  },
+  "nodejs_api_latency": {
+    "cold_start_ms": 1044.407,
+    "steady_state": {
+      "count": 100,
+      "mean_ms": 363.634,
+      "median_ms": 347.264,
+      "p95_ms": 513.981,
+      "p99_ms": 593.542,
+      "min_ms": 298.259,
+      "max_ms": 593.542,
+      "std_dev_ms": 59.364
+    },
+    "error_rate_pct": 0.0,
+    "total_requests": 100,
+    "status_distribution": {
+      "200": 100
+    }
+  },
+  "recommendation_quality": {
+    "num_profiles_evaluated": 6,
+    "macro_precision_at_5": 0.3333,
+    "macro_precision_at_5_pct": 33.33,
+    "macro_recall_at_5": 0.0529,
+    "macro_recall_at_5_pct": 5.29,
+    "profiles": [
+      {
+        "profile_id": "P1",
+        "name": "Ramesh Patil",
+        "archetype": "Smallholder Sugarcane Farmer in Canal/Irrigated Belt",
+        "state": "Karnataka",
+        "district": "Mandya",
+        "crop": "Sugarcane",
+        "land_size_acres": 2.0,
+        "category": "General",
+        "gender": "Male",
+        "total_ground_truth_relevant": 11,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.0909,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5905,
+            "title": "Karnataka Sugarcane Subsurface Drip & Mechanization Initiative",
+            "score": 0.238,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Direct match for your crop: Sugarcane",
+              "Water/Irrigation support for Mandya's Southern Dry Zone"
+            ]
+          },
+          {
+            "scheme_id": 5901,
+            "title": "Karnataka Raitha Siri Scheme (Millets & Dry Zone Incentive)",
+            "score": 0.1674,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (2.0 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5903,
+            "title": "Krishi Bhagya Scheme (Farm Ponds & Micro-Irrigation for Drylands)",
+            "score": 0.1193,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Mandya's Southern Dry Zone",
+              "Tailored for Small & Marginal Landholders (2.0 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5906,
+            "title": "Kalaburagi GI Red Gram (Tur Dal) Promotion & Mini-Mill Mission",
+            "score": 0.1072,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (2.0 Acres)",
+              "Active for current Rabi Agricultural Sowing Season"
+            ]
+          },
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.1072,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Mandya's Southern Dry Zone",
+              "Tailored for Small & Marginal Landholders (2.0 Acres)"
+            ]
+          }
+        ]
+      },
+      {
+        "profile_id": "P2",
+        "name": "Lakshmi Devi",
+        "archetype": "Marginal Female Paddy Farmer (SC Category) in Water-Stressed Zone",
+        "state": "Karnataka",
+        "district": "Kolar",
+        "crop": "Paddy",
+        "land_size_acres": 1.5,
+        "category": "SC",
+        "gender": "Female",
+        "total_ground_truth_relevant": 23,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.0435,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.1223,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (1.5 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5084,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Large cardamom Irrigation Land Development : Irrigation / water storage structures(nos)",
+            "score": 0.1032,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Tailored for Small & Marginal Landholders (1.5 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5246,
+            "title": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+            "score": 0.1018,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: land holding, water"
+            ]
+          },
+          {
+            "scheme_id": 5911,
+            "title": "Karnataka Ganga Kalyana Scheme (Free Irrigation Borewells)",
+            "score": 0.0781,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (1.5 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5245,
+            "title": "Large cardamom Irrigation Land Development : Rainwater harvesting structure(nos)",
+            "score": 0.0753,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: water, water storage"
+            ]
+          }
+        ]
+      },
+      {
+        "profile_id": "P3",
+        "name": "Basavaraj Gowda",
+        "archetype": "Semi-Medium Commercial Cotton Farmer in Northern Transition Zone",
+        "state": "Karnataka",
+        "district": "Haveri",
+        "crop": "Cotton",
+        "land_size_acres": 4.5,
+        "category": "OBC",
+        "gender": "Male",
+        "total_ground_truth_relevant": 10,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 0,
+        "precision_at_5": 0.0,
+        "recall_at_5": 0.0,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.1184,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Matched key terms: karnataka, farmer"
+            ]
+          },
+          {
+            "scheme_id": 5246,
+            "title": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+            "score": 0.1057,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: land holding, farmer"
+            ]
+          },
+          {
+            "scheme_id": 5084,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Large cardamom Irrigation Land Development : Irrigation / water storage structures(nos)",
+            "score": 0.1046,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: farming, farmer"
+            ]
+          },
+          {
+            "scheme_id": 5245,
+            "title": "Large cardamom Irrigation Land Development : Rainwater harvesting structure(nos)",
+            "score": 0.0802,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: water storage, storage"
+            ]
+          },
+          {
+            "scheme_id": 5911,
+            "title": "Karnataka Ganga Kalyana Scheme (Free Irrigation Borewells)",
+            "score": 0.0714,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Matched key terms: karnataka, agricultural"
+            ]
+          }
+        ]
+      },
+      {
+        "profile_id": "P4",
+        "name": "Kavitha Rao",
+        "archetype": "Horticulture & Plantation Grower in Western Ghats Hilly Zone",
+        "state": "Karnataka",
+        "district": "Kodagu",
+        "crop": "Coffee",
+        "land_size_acres": 3.5,
+        "category": "General",
+        "gender": "Female",
+        "total_ground_truth_relevant": 59,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 3,
+        "precision_at_5": 0.6,
+        "recall_at_5": 0.0508,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.1195,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Matched key terms: farmer, water storage"
+            ]
+          },
+          {
+            "scheme_id": 5246,
+            "title": "Large cardamom Irrigation Land Development : Irrigation equipment (nos)",
+            "score": 0.1067,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: land holding, farmer"
+            ]
+          },
+          {
+            "scheme_id": 5084,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Large cardamom Irrigation Land Development : Irrigation / water storage structures(nos)",
+            "score": 0.1056,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Matched key terms: farming, farmer"
+            ]
+          },
+          {
+            "scheme_id": 5153,
+            "title": "Development Support for Coffee in Traditional Areas: Water Augmentation",
+            "score": 0.088,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Direct match for your crop: Coffee"
+            ]
+          },
+          {
+            "scheme_id": 5788,
+            "title": "Development Support for Coffee in Traditional Areas: Eco-certification of Coffee",
+            "score": 0.0871,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Direct match for your crop: Coffee"
+            ]
+          }
+        ]
+      },
+      {
+        "profile_id": "P5",
+        "name": "Channamma Byregowda",
+        "archetype": "Marginal Women Silk / Sericulture Artisan in Southern Dry Belt",
+        "state": "Karnataka",
+        "district": "Ramanagara",
+        "crop": "Sericulture",
+        "land_size_acres": 1.0,
+        "category": "General",
+        "gender": "Female",
+        "total_ground_truth_relevant": 11,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 1,
+        "precision_at_5": 0.2,
+        "recall_at_5": 0.0909,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5904,
+            "title": "Karnataka Reshme Siri & Bivoltine Silk Sericulture Scheme",
+            "score": 0.2738,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Direct match for your crop: Sericulture",
+              "Water/Irrigation support for Ramanagara's Eastern Dry Zone"
+            ]
+          },
+          {
+            "scheme_id": 5901,
+            "title": "Karnataka Raitha Siri Scheme (Millets & Dry Zone Incentive)",
+            "score": 0.1733,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (1.0 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5906,
+            "title": "Kalaburagi GI Red Gram (Tur Dal) Promotion & Mini-Mill Mission",
+            "score": 0.1025,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Tailored for Small & Marginal Landholders (1.0 Acres)",
+              "Active for current Rabi Agricultural Sowing Season"
+            ]
+          },
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.0984,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Ramanagara's Eastern Dry Zone",
+              "Tailored for Small & Marginal Landholders (1.0 Acres)"
+            ]
+          },
+          {
+            "scheme_id": 5903,
+            "title": "Krishi Bhagya Scheme (Farm Ponds & Micro-Irrigation for Drylands)",
+            "score": 0.0968,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Ramanagara's Eastern Dry Zone",
+              "Tailored for Small & Marginal Landholders (1.0 Acres)"
+            ]
+          }
+        ]
+      },
+      {
+        "profile_id": "P6",
+        "name": "Mallikarjun Rathod",
+        "archetype": "Rainfed Pulses/Millets Smallholder (ST Category) in Arid Northeast Karnataka",
+        "state": "Karnataka",
+        "district": "Kalaburagi",
+        "crop": "Pulses",
+        "land_size_acres": 3.0,
+        "category": "ST",
+        "gender": "Male",
+        "total_ground_truth_relevant": 97,
+        "top5_retrieved_count": 5,
+        "true_positives_in_top5": 4,
+        "precision_at_5": 0.8,
+        "recall_at_5": 0.0412,
+        "top5_recommendations": [
+          {
+            "scheme_id": 5906,
+            "title": "Kalaburagi GI Red Gram (Tur Dal) Promotion & Mini-Mill Mission",
+            "score": 0.2576,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Direct match for your crop: Pulses",
+              "Active for current Rabi Agricultural Sowing Season"
+            ]
+          },
+          {
+            "scheme_id": 5901,
+            "title": "Karnataka Raitha Siri Scheme (Millets & Dry Zone Incentive)",
+            "score": 0.1596,
+            "is_ground_truth_relevant": false,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Matched key terms: subsidy, zone"
+            ]
+          },
+          {
+            "scheme_id": 5903,
+            "title": "Krishi Bhagya Scheme (Farm Ponds & Micro-Irrigation for Drylands)",
+            "score": 0.1108,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Kalaburagi's North Eastern Dry Zone"
+            ]
+          },
+          {
+            "scheme_id": 5367,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom : Small Cardamom Irrigation Land Development : Irrigation / Water Storage Structure (nos)",
+            "score": 0.0933,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "Official State Scheme for Karnataka",
+              "Water/Irrigation support for Kalaburagi's North Eastern Dry Zone"
+            ]
+          },
+          {
+            "scheme_id": 5084,
+            "title": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom:Large cardamom Irrigation Land Development : Irrigation / water storage structures(nos)",
+            "score": 0.0846,
+            "is_ground_truth_relevant": true,
+            "reasons": [
+              "National Central Government Scheme (All India)",
+              "Water/Irrigation support for Kalaburagi's North Eastern Dry Zone"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scalability_evaluation": [
+    {
+      "corpus_size": 50,
+      "data_nature": "Actual Government Schemes",
+      "is_synthetic": false,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 25.469,
+        "median_ms": 24.6,
+        "p95_ms": 33.881,
+        "min_ms": 22.786,
+        "max_ms": 33.881
+      },
+      "http_roundtrip": {
+        "mean_ms": 39.354,
+        "median_ms": 38.5,
+        "p95_ms": 49.111
+      }
+    },
+    {
+      "corpus_size": 100,
+      "data_nature": "Actual Government Schemes",
+      "is_synthetic": false,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 31.15,
+        "median_ms": 30.837,
+        "p95_ms": 37.932,
+        "min_ms": 27.533,
+        "max_ms": 37.932
+      },
+      "http_roundtrip": {
+        "mean_ms": 42.32,
+        "median_ms": 42.01,
+        "p95_ms": 47.234
+      }
+    },
+    {
+      "corpus_size": 250,
+      "data_nature": "Actual Government Schemes",
+      "is_synthetic": false,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 52.551,
+        "median_ms": 51.959,
+        "p95_ms": 70.363,
+        "min_ms": 41.81,
+        "max_ms": 70.363
+      },
+      "http_roundtrip": {
+        "mean_ms": 72.769,
+        "median_ms": 75.384,
+        "p95_ms": 87.758
+      }
+    },
+    {
+      "corpus_size": 500,
+      "data_nature": "Actual Government Schemes",
+      "is_synthetic": false,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 64.672,
+        "median_ms": 62.686,
+        "p95_ms": 73.168,
+        "min_ms": 59.878,
+        "max_ms": 73.168
+      },
+      "http_roundtrip": {
+        "mean_ms": 94.34,
+        "median_ms": 92.097,
+        "p95_ms": 105.807
+      }
+    },
+    {
+      "corpus_size": 957,
+      "data_nature": "Actual Government Schemes",
+      "is_synthetic": false,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 107.099,
+        "median_ms": 107.535,
+        "p95_ms": 117.642,
+        "min_ms": 92.79,
+        "max_ms": 117.642
+      },
+      "http_roundtrip": {
+        "mean_ms": 167.066,
+        "median_ms": 161.684,
+        "p95_ms": 243.605
+      }
+    },
+    {
+      "corpus_size": 1500,
+      "data_nature": "Synthetic Scalability Records (Extrapolated from 957 Real Schemes)",
+      "is_synthetic": true,
+      "iterations": 15,
+      "compute_latency": {
+        "mean_ms": 162.919,
+        "median_ms": 165.308,
+        "p95_ms": 195.295,
+        "min_ms": 131.909,
+        "max_ms": 195.295
+      },
+      "http_roundtrip": {
+        "mean_ms": 244.088,
+        "median_ms": 232.157,
+        "p95_ms": 386.288
+      }
+    }
+  ],
+  "supporting_features": {
+    "weather_api": {
+      "service": "Open-Meteo Weather API (api.open-meteo.com)",
+      "total_requests": 15,
+      "successful_requests": 15,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "mean_ms": 700.06,
+      "median_ms": 633.1,
+      "p95_ms": 1188.94,
+      "min_ms": 561.36,
+      "max_ms": 1188.94,
+      "sample_weather_payload": {
+        "time": "2026-10-22T03:45",
+        "interval": 900,
+        "temperature": 25.4,
+        "windspeed": 12.2,
+        "winddirection": 62,
+        "is_day": 1,
+        "weathercode": 3
+      }
+    },
+    "multilingual_localization": {
+      "supported_languages": [
+        "English (en)",
+        "Hindi (hi)",
+        "Kannada (kn)",
+        "Gujarati (gu)"
+      ],
+      "total_lookups": 50000,
+      "total_duration_ms": 20.581,
+      "latency_per_lookup_microseconds": 0.4116,
+      "throughput_lookups_per_sec": 2429409.0
+    },
+    "pdf_dossier_generation": {
+      "iterations": 25,
+      "pdf_size_bytes": 5206,
+      "output_file": "/home/ritesh/projects/fyp/ai-farmer-schemes/benchmark/sample_generated_dossier.pdf",
+      "mean_ms": 5.39,
+      "median_ms": 4.43,
+      "p95_ms": 8.04,
+      "min_ms": 2.16,
+      "max_ms": 32.03
+    }
+  }
+}

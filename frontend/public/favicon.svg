@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#1a1614"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="14.5" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1.5"/>
+  <!-- Central Stalk -->
+  <path d="M32 50V15" stroke="#d77435" stroke-width="3" stroke-linecap="round"/>
+  <!-- Top Grain Tip -->
+  <path d="M32 11C35.2 14.5 35.2 19.5 32 23C28.8 19.5 28.8 14.5 32 11Z" fill="#fafbf7"/>
+  <!-- Upper Pair of Wheat Grains -->
+  <path d="M31 28C24.5 27.5 20 22.8 20.5 17C26.3 17.5 30.8 22.2 31 28Z" fill="#d77435"/>
+  <path d="M33 28C39.5 27.5 44 22.8 43.5 17C37.7 17.5 33.2 22.2 33 28Z" fill="#fafbf7"/>
+  <!-- Middle Pair of Wheat Grains -->
+  <path d="M31 37C23.8 36.4 18.8 31.2 19.4 24.8C25.8 25.4 30.6 30.6 31 37Z" fill="#fafbf7"/>
+  <path d="M33 37C40.2 36.4 45.2 31.2 44.6 24.8C38.2 25.4 33.4 30.6 33 37Z" fill="#d77435"/>
+  <!-- Lower Base Leaves -->
+  <path d="M31 46C24.5 45.2 20 40.8 20.5 35.5C26 36.2 30.2 40.5 31 46Z" fill="#d77435" fill-opacity="0.85"/>
+  <path d="M33 46C39.5 45.2 44 40.8 43.5 35.5C38 36.2 33.8 40.5 33 46Z" fill="#fafbf7" fill-opacity="0.9"/>
+</svg>
